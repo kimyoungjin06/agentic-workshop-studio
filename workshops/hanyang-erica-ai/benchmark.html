@@ -1,0 +1,44 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ERICA · 레이아웃 스터디 6장</title>
+<style>
+@font-face{font-family:P;src:url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/woff2/PretendardVariable.woff2);font-weight:100 900}*{box-sizing:border-box;margin:0}
+:root{--blue:#006aba;--ink:#0a283d}body{background:#e4ebf0;font-family:P,sans-serif;color:var(--ink);word-break:keep-all}main{position:fixed;inset:0;display:grid;place-items:center}section{background:white;display:none;width:min(100vw,177.77778vh);aspect-ratio:16/9;position:relative;container-type:inline-size}section.on{display:block}
+.frame{position:absolute;inset:6% 6% 5%;display:grid;grid-template-columns:repeat(16,1fr);gap:0;grid-template-rows:11% 79% 10%;font-size:1.9cqw;line-height:1.45}
+header,footer{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-start;color:var(--blue);font-size:1.12cqw;font-weight:700;letter-spacing:.065em}
+footer{grid-row:3;border-top:1px solid #afbfca;color:#435b6c;align-items:flex-end;font-weight:500;letter-spacing:0}
+article{grid-column:1/-1;grid-row:2;position:relative}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.18;font-weight:450}
+h1{font-size:5.8cqw}h2{font-size:3.85cqw}h3{font-size:2.6cqw;font-weight:750}b,strong{font-weight:850}strong{color:var(--blue);font-weight:900}
+.center{display:grid;place-content:center;text-align:center;padding-bottom:3cqw}
+.center p{margin-bottom:2.7cqw;font-size:2.05cqw}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--blue);margin-top:9cqw}
+.steps div:before{content:"";display:block;background:var(--blue);width:1cqw;height:1cqw;transform:translateY(-55%);border-radius:50%}
+.steps h3{margin:2.1cqw 0 1.1cqw}.steps p{font-size:1.64cqw;color:#365266}
+.pair{display:grid;grid-template-columns:1fr 1fr;margin-top:5cqw}
+.pair div{padding:1.1cqw 4cqw 1cqw 0}.pair div+div{border-left:1px solid #9aaeba;padding-left:4cqw;padding-right:0}
+small{font-size:1.4cqw;color:var(--blue);font-weight:700}.pair h3{margin:1.6cqw 0;font-size:3.25cqw}.pair p{font-size:1.85cqw}
+.rows{margin-top:4cqw}.rows p{display:grid;grid-template-columns:18% 82%;border-top:1px solid #b8c6ce;padding:1.8cqw 0;font-size:2.1cqw}.rows b{color:var(--blue)}
+.chart{display:grid;grid-template-columns:24% 60% 16%;row-gap:2.5cqw;align-items:center;margin:4.5cqw 0 3cqw}
+.chart i{height:2.2cqw;background:#9bafbf}.chart i:last-of-type{background:var(--blue)}.chart span{text-align:right;font-variant-numeric:tabular-nums}
+button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:0 .6cqw;font-weight:800}button:hover{color:var(--blue)}.last{background:var(--blue);color:white}.last header,.last footer,.last strong{color:white}.last h1{font-size:5.5cqw;margin:4cqw 0 3.5cqw}.last button:hover{text-decoration:underline}
+@media print{@page{size: 16in 9in;margin:0}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}main{position:static;display:block}section,section.on{display:block;width:100%;break-after:page}button{display:none}}
+</style>
+<main>
+<section><article class="center"><p>지난주에 두 번 이상 반복한 일 하나를 떠올려 보세요.</p><h1>교수님의 하루에서<br><strong>무엇을 맡기시겠습니까?</strong></h1></article></section>
+<section><article><h2>영수증 한 장으로 보는 <b>AI의 변화</b></h2>
+<div class="steps"><div><h3>언어</h3><p>출장 보고서의<br>초안을 씁니다.</p></div><div><h3>시각</h3><p>사진에서 날짜와<br>금액을 읽습니다.</p></div><div><h3>검색</h3><p>최신 출장 규정을<br>찾아 대조합니다.</p></div><div><h3>도구</h3><p>허용된 양식에<br>값을 입력합니다.</p></div><div><h3><strong>에이전트</strong></h3><p>중복을 점검하고<br>승인을 요청합니다.</p></div></div></article></section>
+<section><article><h2>같은 숫자도 <b>단위</b>가 있어야 해석할 수 있습니다.</h2><div class="pair"><div><small>파일 A</small><h3>t, x</h3><p>1000, 5.4<br><br>1000은 초일까요, 밀리초일까요?<br>장비 기록을 확인할 때까지 보류합니다.</p></div><div><small>파일 B</small><h3><strong>time_ms, position_mm</strong></h3><p>1000, 5.4<br><br>1초에 측정한 변위는 5.4 mm입니다.<br>분석 코드가 시간축을 환산할 수 있습니다.</p></div></div></article></section>
+<section><article><h2>새 대화에서 <b>어디까지 복원</b>할 수 있을까요?</h2>
+<div class="rows"><p><b>목표</b><span>이전 대화 없이 두 파일의 분석 결과를 설명합니다.</span></p><p><b>실행</b><span>같은 lab 폴더에서 <strong>python tools/session.py check</strong>를 실행합니다.</span></p><p><b>확인</b><span>HANDOFF.md에서 결과를 찾고, 두 파일의 단위를 대조합니다.</span></p></div></article></section>
+<section><article><h2>실험 06에서는 <b>지수 감쇠</b>의 예측 오차가 가장 작았습니다.</h2>
+<div class="chart"><div>일정 진폭</div><i style="width:100%"></i><span>1.801 mm</span><div>역수 감쇠</div><i style="width:29.2737%"></i><span>0.527 mm</span><b>지수 감쇠</b><i style="width:2.222%"></i><span><strong>0.040 mm</strong></span></div>
+<p>처음 5초로 계수를 추정하고, 뒤 3초의 변위로 예측 오차를 계산했습니다.</p></article></section>
+<section class="last"><article><h1>우리 연구실에서만<br>찾을 수 있는 <strong>데이터</strong>는 무엇입니까?</h1>
+<p>처음에 고른 업무로 돌아가 보세요.<br>어떤 자료를 읽고, 어떤 절차를 따르고, 어디서 멈춰야 할까요?</p></article></section>
+</main>
+<script>
+const labels=[['01    /    SWISS INTERNATIONAL','도입 질문','업무 하나를 고르고 마지막 장에서 다시 확인합니다.'],['02    /    SWISS INTERNATIONAL','기능의 확장','업무 수행 순서에 따른 예시입니다. 제품 출시 순서와는 다릅니다.'],['03    /    SWISS INTERNATIONAL','데이터 비교','교육용 예시 값입니다. 실제 단위는 원본 기록에서 확인합니다.'],['04    /    COURSE MODULE','실습 안내','검사 실패 시 변경된 파일과 원인을 먼저 확인합니다.'],['05    /    CARTESIAN  +  SWISS','연구 결과','합성 실험 06    /    예측 RMSE (mm)    /    막대가 짧을수록 오차가 작습니다.'],['06    /    ERICA','마무리 질문','한양대학교 ERICA AI 이니셔티브 세미나   ·   강의 시안']]
+const pages=[...document.querySelectorAll('section')]
+pages.forEach((s,i)=>{const a=s.querySelector('article'),d=document.createElement('div');d.className='frame';d.innerHTML='<header><span>'+labels[i][0]+'</span><span>'+labels[i][1]+'</span></header><footer><span>'+labels[i][2]+'</span><span><button aria-label="이전">←</button>　'+(i+1)+' / 6　<button aria-label="다음">→</button></span></footer>';d.insertBefore(a,d.lastChild);s.append(d);d.querySelectorAll('button').forEach((b,k)=>b.onclick=()=>move(k?1:-1))})
+let now=0;function show(){now=Math.max(0,Math.min(5,(parseInt(location.hash.slice(1))||1)-1));pages.forEach((p,i)=>p.classList.toggle('on',i===now))}
+function move(n){location.hash=((now+n+6)%6)+1}window.onhashchange=show;window.onkeydown=e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)};show()
+</script></html>

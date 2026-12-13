@@ -2,6 +2,12 @@
 
 **한양대 ERICA AI 이니셔티브 세미나 자료 보관** · 교수 대상 2시간 강의에서 사용한 원고, 실습 파일과 결과물을 강의 시점의 버전으로 보관합니다.
 
+## 다음 강의 준비
+
+[47장 강의 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
+
+개정안은 기존 Canva 저장본과 구분한다. 현재 배포 자료는 아래에서 찾는다.
+
 ## 시작하기
 
 1. [공통 지침](AGENTS.md), [설계 기준](DESIGN.md)과 [현재 상태](HANDOFF.md)를 읽습니다.
