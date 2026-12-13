@@ -13,7 +13,7 @@ def check(folder):
     for package in ("start", "resume"):
         with ZipFile(folder / (package + ".zip")) as z:
             names = set(z.namelist())
-            for path in ("README.md", "slides63.md", "teams.md", "lab/tools/session.py", "lab/tools/replay.py",
+            for path in ("README.md", "slides63.md", "teams.md", "materials/ab.md", "lab/tools/session.py", "lab/tools/replay.py",
                          "lab/data/01.csv", "lab/wiki/protocol.md", "lab/runs/live/.gitkeep"):
                 if z.read(path) != (BASE / path).read_bytes():
                     raise SystemExit(f"{package}: source mismatch {path}")

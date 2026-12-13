@@ -36,11 +36,13 @@ def replay():
         run(lab, "tools/session.py", "save")
         run(lab, "scripts/batch.py")
         run(lab, "tools/session.py", "audit")
-        for stem in ("01", "02", "03", "04", "06", "07"):
+        with (root / "outputs/summary.csv").open(encoding="utf-8-sig") as stream:
+            stems = [Path(r["file"]).stem for r in csv.DictReader(stream) if r["status"] != "HOLD"]
+        for stem in ["01", "02", *stems]:
             pairs = zip(values(root, stem), values(lab, stem))
             if not all(math.isclose(a, b, abs_tol=1e-6, rel_tol=0) for a, b in pairs):
                 raise SystemExit(f"{stem} 재실행 추정값 불일치")
-    print("새 출력 폴더에서 6건 재현 및 05 보류 확인")
+    print("새 출력 폴더에서 추정값 재현 및 단위 미상 보류 확인")
 
 
 if __name__ == "__main__":

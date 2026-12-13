@@ -1,6 +1,6 @@
 # ERICA 강의 인계
 
-[발표 63장](workshops/hanyang-erica-ai/slides63.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:30에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
+[발표 63장](workshops/hanyang-erica-ai/slides63.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:28에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
 
 - [검토 기록](workshops/hanyang-erica-ai/review61.md)에 시안, 본문, 저장 후 확인 항목을 구분했다. 47장 진행표는 이전 판이다. 현장 시간은 별도 실측한다.
 - [강사 리허설](workshops/hanyang-erica-ai/instructor.md)의 second, save, check, next, audit, 06 예측 오차 검사를 다시 통과했다.
@@ -31,3 +31,7 @@
 | 저장과 배포 | 시작본의 강사 안내 상대 링크 누락 | 공개 링크로 수정. 시작·복구 ZIP을 각각 새 경로에서 재실행하고 audit까지 확인 |
 
 Canva 저장 후 표지·목차를 기존 이미지와 대조하고 63개 노트와 마지막 QR을 확인했다. 강의실 투사와 실제 시간, 참가자의 팀 기능 사용은 미검증이다.
+
+## 현장판 63장
+
+[최신 진행과 검증](workshops/hanyang-erica-ai/field.md)을 우선한다. 52쪽 잔차와 53쪽 판정 순서를 유지한다. 61장 평가 기록은 이전 판의 이력이다. [제작 요청문](.agents/skills/lecture-emphasis/prompt.md)을 사용한다.

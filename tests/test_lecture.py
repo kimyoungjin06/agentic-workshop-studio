@@ -12,8 +12,11 @@ class LectureReview(unittest.TestCase):
         pages = re.findall(r'^## (\d+) ·', text, re.M)
         self.assertEqual(list(map(int, pages)), list(range(1, 64)))
         ranges = re.findall(r'^\| (\d+):(\d+)–(\d+):(\d+) \| (\d+)(?:–(\d+))? \|', text, re.M)
+        self.assertIn("| 13:00–13:05 | 휴식 |", text)
         minute, page = 720, 1
         for h, m, H, M, first, last in ranges:
+            if minute == 780 and page == 39:
+                minute += 5
             self.assertEqual((int(h)*60 + int(m), int(first)), (minute, page))
             end = int(H)*60 + int(M)
             self.assertGreater(end, minute)

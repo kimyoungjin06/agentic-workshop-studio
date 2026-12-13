@@ -82,7 +82,8 @@ def save():
     first, second = parameters("01"), parameters("02")
     require(abs(first[0]-second[0]) < 1e-6 and abs(first[1]-second[1]) < 1e-6,
             "초와 밀리초의 추정값 차이를 확인하세요.")
-    require(abs(first[0] - .30) < .015 and abs(first[1] - 1.25) < .015,
+    _, gamma, freq, _, _ = reference_fit(ROOT / "data/01.csv")
+    require(abs(first[0] - gamma) < .015 and abs(first[1] - freq) < .015,
             "교육용 기준 범위를 벗어났습니다. 단위와 모델을 확인하세요.")
     text = f"""# 1부 분석 인계
 
@@ -141,6 +142,34 @@ def stage(numbers):
         print("준비 완료", name)
 
 
+def reference_fit(path):
+    """Independently recompute checks from observations after submission."""
+    import numpy as np
+    from scipy.optimize import curve_fit
+
+    with path.open(encoding="utf-8-sig") as stream:
+        header = next(csv.reader(stream))
+    scale = {"time_s": 1., "time_ms": .001}.get(header[0])
+    if scale is None:
+        return "HOLD", None, None, None, None
+    raw = np.genfromtxt(path, delimiter=",", skip_header=1)
+    valid = raw[np.isfinite(raw).all(axis=1)]
+    t, x = valid.T
+    t = t * scale
+    dt = np.median(np.diff(t))
+    f = np.fft.rfftfreq(len(x), dt)[np.argmax(abs(np.fft.rfft(x - x.mean())))]
+
+    def model(time, gamma, freq, a, b, offset):
+        theta = 2 * np.pi * freq * time
+        return offset + np.exp(-gamma * time) * (a * np.cos(theta) + b * np.sin(theta))
+
+    pars, _ = curve_fit(model, t, x, p0=(1 / np.ptp(t), f, np.ptp(x) / 2, 0., x.mean()), maxfev=10000)
+    residual = x - model(t, *pars)
+    peak, rms = abs(residual).max(), np.sqrt(np.mean(residual ** 2))
+    review = peak > 1 or rms > .15 or (len(raw) - len(valid)) / len(raw) > .01
+    return ("REVIEW" if review else "OK"), pars[0], pars[1], peak, rms
+
+
 def audit():
     check()
     for name, value in ORIGINAL.items():
@@ -157,18 +186,19 @@ def audit():
         require(set(reader.fieldnames or []) == columns and len(reader.fieldnames)==5, "요약표 열 이름 확인 필요")
         rows = list(reader)
         require(all(None not in r and None not in r.values() for r in rows), "요약표 행 길이 확인 필요")
-    expected = {"03.csv":"OK", "04.csv":"REVIEW", "05.csv":"HOLD", "06.csv":"OK", "07.csv":"REVIEW"}
+    expected = {f"{i:02}.csv" for i in range(3, 8)}
     require(len(rows)==5 and {r["file"] for r in rows}==set(expected), "03~07을 한 줄씩 기록하세요.")
     figures = {digest(output(f"outputs/{i}/figure.png")) for i in ("01", "02")}
     for row in rows:
         name = row["file"]
-        require(row["status"]==expected[name] and row["reason"].strip(), f"판정 근거와 상태를 확인하세요. {name}")
+        status, gamma, freq, peak, rms = reference_fit(ROOT / "data" / name)
+        require(row["status"]==status and row["reason"].strip(), f"판정 근거와 상태를 확인하세요. {name}")
         require(name in progress, f"진행 기록 누락: {name}")
         reason = row["reason"].strip()
-        if name=="05.csv":
+        if status == "HOLD":
             for item in ("parameters.csv", "figure.png", "figure.pdf"):
-                require(not (ROOT / "outputs/05" / item).exists(), f"05 보류 파일에 추정 산출물이 있습니다: {item}")
-            require("A1" in reason, "05.csv 단위 보류 근거 A1 누락")
+                require(not (ROOT / "outputs" / name[:2] / item).exists(), f"{name} 보류 파일에 추정 산출물이 있습니다: {item}")
+            require("A1" in reason, f"{name} 단위 보류 근거 A1 누락")
             require(not row["gamma_s_inv"].strip() and not row["f_hz"].strip(), "단위 미상 파일은 추정값을 비워 두세요.")
             continue
         require(any(code in reason for code in ("A2", "A3", "A4")), f"{name}의 판정 근거에 지침 번호 필요")
@@ -185,12 +215,9 @@ def audit():
         require(all(math.isfinite(x) and x > 0 for x in values), f"{name} 추정값은 양의 유한수여야 합니다.")
         require(all(math.isclose(x, y, rel_tol=1e-6, abs_tol=1e-8)
                     for x, y in zip(values, parameters(stem))), f"{name} 요약표와 개별 추정값 불일치")
-        # Reference intervals apply only to the distributed synthetic fixtures.
-        target = {"03": .29988, "04": .30136, "06": .54716, "07": .31536}[stem]
-        require(abs(values[0] - target) < .02 and abs(values[1] - 1.25) < .02,
-                f"{name} 교육용 검산 범위 밖입니다. 단위와 적합 결과를 확인하세요.")
-        if expected[name] == "REVIEW":
-            peak, rms = {"04": (5.913, .302), "07": (2.292, 1.034)}[stem]
+        require(abs(values[0] - gamma) < .02 and abs(values[1] - freq) < .02,
+                f"{name} 원자료 재적합과 차이가 큽니다. 단위와 추정값을 확인하세요.")
+        if status == "REVIEW" and (peak > 1 or rms > .15):
             numbers = [float(x) for x in re.findall(r"(?<![A-Za-z])(?:[0-9]+[.][0-9]+|[.][0-9]+)", reason)]
             require(any(code in reason and any(abs(x - val) < .015 for x in numbers)
                         for code, val in (("A2", peak), ("A4", rms))),
