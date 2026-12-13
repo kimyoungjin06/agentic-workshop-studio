@@ -13,7 +13,7 @@
 
 ## 1부 복구
 
-참가자 폴더를 보존하고 새 위치에 배포본 lab을 복사한다. reference/lab/scripts/analyze.py와 reference/lab/runs/part1/spec.md를 같은 상대 경로에 복사한다. 복사본 lab에서 아래를 실행한다.
+참가자가 작업한 폴더는 그대로 둔다. 배포본의 lab을 새 위치에 복사한다. reference/lab/scripts/analyze.py와 reference/lab/runs/part1/spec.md를 같은 상대 경로에 복사한다. 복사본 lab에서 아래를 실행한다.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -27,7 +27,7 @@ python tools/session.py save
 
 ## 2부 복구
 
-같은 폴더에서 새 대화를 연다. reference/lab/scripts의 batch.py와 compare.py를 scripts/에 복사한다. 두 파일은 강사용 analyze.py의 함수 규격을 사용한다.
+앞서 쓴 lab 폴더에서 새 대화를 연다. reference/lab/scripts의 batch.py와 compare.py를 scripts/에 복사한다. 두 파일은 강사용 analyze.py의 함수 규격을 사용한다.
 
 ```sh
 python tools/session.py check
@@ -37,7 +37,7 @@ python tools/session.py audit
 python scripts/compare.py
 ```
 
-03과 06은 통과, 04와 07은 검토, 05는 추정값을 비운 채 보류한다. [검증한 예시 표](reference/summary.csv)와 대조한다. 06의 예측 RMSE는 일정 1.80107, 역수 0.52724, 지수 0.04002 mm다. audit는 파일과 일부 수치를 검사한다. 연구자가 원인과 해석을 검토한다.
+03과 06은 통과, 04와 07은 검토, 05는 추정값을 비운 채 보류한다. [검증한 예시 표](reference/summary.csv)와 대조한다. 06의 예측 RMSE는 일정 1.80107, 역수 0.52724, 지수 0.04002 mm다. audit는 파일과 일부 수치를 검사한다. 잔차에 이런 패턴이 생긴 이유는 연구자가 직접 판단한다.
 
 ## 시연 범위와 출처
 
