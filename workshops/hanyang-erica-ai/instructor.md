@@ -57,3 +57,13 @@ python scripts/compare.py
 - map.html은 실습 위키 3개 문서의 정적 지도다. rag.html은 문자 조각의 일치도를 활용한 검색 실습이다. 답변 생성은 인용문을 복사해 에이전트에 요청한다. 문서 안에 없는 제조사는 미확인으로 두고, 검증된 내용만 wiki에 반영한다.
 - [Atlas](https://github.com/papapitufo/atlas)의 예시 지도에는 별도 [MIT 고지](materials/Atlas-LICENSE.txt)가 적용된다. 선별된 예시 구조이며 참가자 폴더를 실시간 분석하지 않는다.
 - [연구 모델](https://github.com/kimyoungjin06/agentic-research-lab/tree/0fb1ec8f7e20407f1c00a00e46ce5175b5ebe67ee0f7ca1806b37696905f71cb) · [웹 교보재](https://github.com/kimyoungjin06/agentic-visualization-lab/tree/48112080909e4ba5a525218270b2fdd11cf1aa16b4cf2c6c1ae1db4777586b2b). 웹 화면과 강사용 코드의 결과물은 별도로 관리한다.
+
+## 52쪽에서 확인할 반례
+
+기존 결과표 설명 중 30초를 사용한다. 화면에 04.csv의 REVIEW 판정만 남기고 ‘시간 단위 미상’이라는 사유를 가정한다. 참가자가 원자료 첫 행과 잔차에서 사유를 검증하도록 한다.
+
+1. time_s는 초 단위다. 시간 단위 누락은 05번의 보류 사유다.
+2. 04번은 최대 절대 잔차 5.913 mm로 실습 기준 1 mm를 초과한다.
+3. audit는 사유의 존재를 검사한다. 문장이 관측과 일치하는지는 연구자가 대조한다.
+
+[다른 쪽의 반론과 판단 근거](review61.md#비판-검토--자체-검토)도 참조한다.

@@ -29,3 +29,13 @@ class LectureReview(unittest.TestCase):
         for f in ('prompt.md', 'review.md'):
             self.assertIn('](' + f + ')', skill)
             self.assertTrue((folder / f).is_file())
+
+    def test_critical_review(self):
+        skills = ROOT / '.agents/skills'
+        review = (skills / 'lecture-review/SKILL.md').read_text(encoding='utf-8')
+        emphasis = (skills / 'lecture-emphasis/SKILL.md').read_text(encoding='utf-8')
+        self.assertIn('../lecture-review/SKILL.md', emphasis)
+        for step in (2, 4, 6):
+            self.assertIn(f'## {step}단계', review)
+        self.assertIn('$lecture-review', (skills / 'lecture-emphasis/prompt.md').read_text(encoding='utf-8'))
+        self.assertIn('비판 검토 기록', (skills / 'lecture-emphasis/review.md').read_text(encoding='utf-8'))
