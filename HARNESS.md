@@ -28,6 +28,7 @@ Git 제외는 암호화가 아니다. .local/, runs/, private/, 개인 스킬은
 - [knowledge-management](.agents/skills/knowledge-management/SKILL.md) — 실행 기록에서 검증한 지식만 위키로 옮긴다.
 - [lecture-planning](.agents/skills/lecture-planning/SKILL.md) — 강의 대상과 시간을 기준으로 시연과 실습을 배치한다.
 - [workshop-release](.agents/skills/workshop-release/SKILL.md) — 참가자용 자료와 강사 전용 자료를 구분해 검증한다.
+- [lecture-emphasis](.agents/skills/lecture-emphasis/SKILL.md) — 대표 시안과 전체본, 저장 후 결과를 검토한다. [요청문](.agents/skills/lecture-emphasis/prompt.md)과 [검토표](.agents/skills/lecture-emphasis/review.md)를 함께 쓴다.
 - [lecture-review](.agents/skills/lecture-review/SKILL.md) — 발표자료와 최초 요구사항을 대조한다.
 
 [강의 모듈](templates/lecture-module.md)과 [ERICA 전용 스킬](.agents/skills/erica-slides/SKILL.md)을 구분한다. 강의 참가자가 lab/만 열면 그 폴더의 별도 지침을 따른다.

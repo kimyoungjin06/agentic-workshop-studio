@@ -6,6 +6,8 @@
 
 [참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
 
+[61장 발표 흐름](slides61.md)에서 해당 실습 쪽을 찾는다. 1부는 24쪽부터 실습하고 2부는 39쪽에서 새 대화를 연다. 아래 도입부 시간별 사례는 선택 연습이다.
+
 ## 수업 전
 
 Python 3.11 또는 3.12, 프로젝트 파일과 터미널을 쓸 수 있는 Codex 환경을 준비한다. 압축을 전부 풀고 lab에서 다음 작업을 요청한다.

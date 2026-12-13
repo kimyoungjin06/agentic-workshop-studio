@@ -44,3 +44,7 @@
 ## 다음 판의 기준
 
 [강의안](workshops/hanyang-erica-ai/guide.md)에 따라 교수의 하루에서 시작해 시각·검색·도구·접근 권한, 데이터와 스킬로 이어 간다. 연구자가 검증할 부분과 자동 처리 범위를 구분한다. [벤치마크](workshops/hanyang-erica-ai/benchmark.md)와 [제작 스킬](.agents/skills/erica-slides/SKILL.md)을 함께 참고한다. 기존 Canva 37장은 보존한다.
+
+## 제작 단계별 검토
+
+[강의 디자인 제작 순서](.agents/skills/lecture-emphasis/SKILL.md)와 [검토 기록](.agents/skills/lecture-emphasis/review.md)을 사용한다. 전체 제작 전 대표 시안을 먼저 검토한다.

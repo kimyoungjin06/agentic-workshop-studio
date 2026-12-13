@@ -25,10 +25,13 @@ for item in ("HARNESS.md", "templates/profile.example.md", "templates/brief.md",
              "scripts/harness.py", "tests/test_harness.py"):
     if not (root / item).is_file():
         errors.append(item)
-for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-management', 'lecture-planning', 'workshop-release', 'lecture-review', 'erica-slides'):
+for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-management', 'lecture-planning', 'workshop-release', 'lecture-review', 'erica-slides', 'lecture-emphasis'):
     path = root / ".agents/skills" / skill / "SKILL.md"
     if not path.is_file() or f"name: {skill}\n" not in path.read_text(encoding="utf-8"):
         errors.append(skill)
+for name in ('prompt.md', 'review.md'):
+    if not (root / '.agents/skills/lecture-emphasis' / name).is_file():
+        errors.append(name)
 if errors:
     raise SystemExit("확인 필요 — " + ", ".join(errors))
 print("지침 연결 및 필수 파일 확인 완료")

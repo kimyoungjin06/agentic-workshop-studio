@@ -1,7 +1,8 @@
 # ERICA 강의 인계
 
-[발표 47장](workshops/hanyang-erica-ai/slides47.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:30에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
+[발표 61장](workshops/hanyang-erica-ai/slides61.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:30에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
 
+- [검토 기록](workshops/hanyang-erica-ai/review61.md)에 시안, 본문, 저장 후 확인 항목을 구분했다. 47장 진행표는 이전 판이다. 현장 시간은 별도 실측한다.
 - [강사 리허설](workshops/hanyang-erica-ai/instructor.md)의 second, save, check, next, audit, 06 예측 오차 검사를 다시 통과했다.
 - 모의 정산과 반감기 비교 파일은 materials에 있다. 별도 세션에서 만든 세 화면을 C, A, B 순으로 비교한다. 조건당 1회다. 참가자 ZIP과 1부 복구 ZIP은 실습실에서 내려받는다.
 - 발표 전 실험 웹페이지와 현장 권한, 글꼴을 확인한다.
