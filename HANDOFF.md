@@ -1,6 +1,6 @@
 # ERICA 강의 인계
 
-[발표 61장](workshops/hanyang-erica-ai/slides61.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:30에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
+[발표 63장](workshops/hanyang-erica-ai/slides63.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:30에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
 
 - [검토 기록](workshops/hanyang-erica-ai/review61.md)에 시안, 본문, 저장 후 확인 항목을 구분했다. 47장 진행표는 이전 판이다. 현장 시간은 별도 실측한다.
 - [강사 리허설](workshops/hanyang-erica-ai/instructor.md)의 second, save, check, next, audit, 06 예측 오차 검사를 다시 통과했다.
@@ -18,3 +18,16 @@
 ## 독립 재검토 후 수정본
 
 앞선 미해결 목록 중 인계 검증과 산출물 검사는 수정했다. [검토 결과](workshops/hanyang-erica-ai/review61.md)와 [강사 준비](workshops/hanyang-erica-ai/instructor.md)를 따른다. 강사 코드에는 스킬 복사와 재실행 검증을 포함한다. 두 패키지는 python3 scripts/check_participant_packages.py 경로 명령으로 함께 확인한다. 원고 번호는 표지와 목차 포함 기준이다.
+
+## 63장 발표본 · 독립 검토
+
+[심화 과제](workshops/hanyang-erica-ai/teams.md)와 [강사용 검산](workshops/hanyang-erica-ai/instructor.md)을 추가했다. 1~58쪽은 유지했다. 이전 61장 검토 기록은 해당 버전에만 적용한다.
+
+| 구간 | 독립 검토에서 나온 문제 | 제작자 조치와 재검사 |
+|---|---|---|
+| 59–63쪽 | 토론과 과제 안내 시간 중복 | 마지막 30초를 과제 안내에 배정하고 총 120분 확인 |
+| 60–62쪽 | 평형점 출처와 오류값 의미, 승인 주체 불명확 | 추정 방법, 시험값 표시, 연구책임자 승인 명시. 새 검토자가 화면 재확인 |
+| 선택 과제 B | 피크 검출과 평형점 재계산에 따라 결과가 달라짐 | 01 전용 돌출도와 제외 조건 명시. 새 검토자가 9개 봉우리와 검산값 재현 |
+| 저장과 배포 | 시작본의 강사 안내 상대 링크 누락 | 공개 링크로 수정. 시작·복구 ZIP을 각각 새 경로에서 재실행하고 audit까지 확인 |
+
+Canva 저장 후 표지·목차를 기존 이미지와 대조하고 63개 노트와 마지막 QR을 확인했다. 강의실 투사와 실제 시간, 참가자의 팀 기능 사용은 미검증이다.

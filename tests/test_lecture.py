@@ -3,14 +3,14 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-DECK = ROOT / 'workshops/hanyang-erica-ai/slides61.md'
+DECK = ROOT / 'workshops/hanyang-erica-ai/slides63.md'
 
 
 class LectureReview(unittest.TestCase):
     def test_schedule(self):
         text = DECK.read_text(encoding='utf-8')
         pages = re.findall(r'^## (\d+) ·', text, re.M)
-        self.assertEqual(list(map(int, pages)), list(range(1, 62)))
+        self.assertEqual(list(map(int, pages)), list(range(1, 64)))
         ranges = re.findall(r'^\| (\d+):(\d+)–(\d+):(\d+) \| (\d+)(?:–(\d+))? \|', text, re.M)
         minute, page = 720, 1
         for h, m, H, M, first, last in ranges:
@@ -19,7 +19,7 @@ class LectureReview(unittest.TestCase):
             self.assertGreater(end, minute)
             self.assertGreaterEqual(int(last or first), page)
             minute, page = end, int(last or first)+1
-        self.assertEqual((minute, page), (840, 62))
+        self.assertEqual((minute, page), (840, 64))
         self.assertNotRegex(text, r'canva\.com/design|[\w.+-]+@[\w.-]+\.[A-Za-z]+')
 
     def test_skill(self):
