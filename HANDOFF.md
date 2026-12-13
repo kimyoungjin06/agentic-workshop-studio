@@ -12,3 +12,5 @@
 [사용 안내](HARNESS.md)에서 시작한다. 공통 스킬 네 개와 분야별 절차를 연결했다. 설정 유무와 중복 생성 방지를 별도 복사본에서 검사했다. 다음 프로젝트는 scripts/harness.py new로 작업 기록을 만들고 원본 예제를 보존한다.
 
 [비판 검토](.agents/skills/lecture-review/SKILL.md)를 구성·시안·전체 검토에 연결했다. 52쪽에서 잘못된 판정 사유가 자동 검사를 통과하는 반례를 다룬다. [검토 기록](workshops/hanyang-erica-ai/review61.md)과 강사 안내를 함께 확인한다.
+
+[독립 검토 1차](workshops/hanyang-erica-ai/review61.md)를 마쳤다. 이후에는 단계별 새 검토자를 사용한다. 인계문 및 산출물 검증 누락은 강사 안내로 보완했으며 코드 수정과 재검증은 남았다.

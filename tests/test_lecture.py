@@ -39,3 +39,13 @@ class LectureReview(unittest.TestCase):
             self.assertIn(f'## {step}단계', review)
         self.assertIn('$lecture-review', (skills / 'lecture-emphasis/prompt.md').read_text(encoding='utf-8'))
         self.assertIn('비판 검토 기록', (skills / 'lecture-emphasis/review.md').read_text(encoding='utf-8'))
+
+    def test_independent_review_instructions(self):
+        skills = ROOT / '.agents/skills'
+        policy = (skills / 'lecture-review/independent.md').read_text(encoding='utf-8')
+        for role in ('구성·논리', '시각·가독성', '실습·재현'):
+            self.assertIn(role, policy)
+        self.assertIn('fork_turns="none"', policy)
+        self.assertIn('미실시', policy)
+        for name in ('lecture-review', 'lecture-emphasis'):
+            self.assertIn('independent.md', (skills / name / 'SKILL.md').read_text(encoding='utf-8'))
