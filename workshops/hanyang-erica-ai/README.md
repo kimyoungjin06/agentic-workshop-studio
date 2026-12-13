@@ -8,7 +8,7 @@
 
 [참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
 
-실습은 아래 시간표를 따라간다. [64장 발표 흐름](slides64.md)에는 정답이 있으므로 잔차 판정을 마친 뒤 복습할 때 연다. 1부는 24쪽부터 실습하고 2부는 39쪽에서 새 대화를 연다. 아래 도입부 시간별 사례는 선택 연습이다.
+실습은 아래 시간표를 따라간다. [54장 발표 흐름](slides54.md)에는 정답이 있으므로 잔차 판정을 마친 뒤 복습할 때 연다. 1부는 24쪽부터 실습하고 2부는 34쪽에서 새 대화를 연다. 아래 도입부 시간별 사례는 선택 연습이다.
 
 **최종 목표**는 같은 분석을 새 파일에 적용하고, 자동화해도 되는 단계와 연구자가 판단할 근거를 정하는 것이다. 원고와 결과표는 판단을 기록한 뒤 열고 에이전트에는 lab만 제공한다.
 
@@ -139,13 +139,13 @@ python tools/session.py check를 실행하고 실패하면 변경 사항만 보�
 materials/rag.html을 열어 검색 수를 1개와 2개로 바꾼다. 두 번째 질문에 어떤 문서가 근거로 나오는지 비교한다. 복사한 요청문은 별도 대화에 붙여 넣는다. 장비 제조사를 묻고 인용문이 답변을 뒷받침하는지 확인한다. 작업 중인 2부 대화로 돌아온다.
 
 ### 13:24–13:39 직접 실습 · 목표 실행
-위키 검색을 위해 별도 대화를 열었다면 2부 분석 대화로 돌아온다. 먼저 wiki/protocol.md를 읽는다. 단위 미상은 보류한다. 최대 절대 잔차 1 mm, 결측률 1%, 잔차 RMS 0.15 mm 중 하나라도 초과하면 검토한다. 13:34에는 발표 화면 52쪽이나 직접 만든 잔차 그래프만 보고 04와 07을 검토할 이유를 하나씩 적는다. 두 근거를 모두 적은 뒤 53쪽과 결과표를 확인한다. Codex CLI의 /goal을 사용할 수 있으면 한 줄 전체를 입력한다. 일반 대화에서는 /goal 뒤의 본문을 입력한다.
+위키 검색을 위해 별도 대화를 열었다면 2부 분석 대화로 돌아온다. 먼저 wiki/protocol.md를 읽는다. 단위 미상은 보류한다. 최대 절대 잔차 1 mm, 결측률 1%, 잔차 RMS 0.15 mm 중 하나라도 초과하면 검토한다. 13:34에는 발표 화면의 두 잔차 그래프나 직접 만든 잔차 그래프만 보고 04와 07을 검토할 이유를 하나씩 적는다. 두 근거를 모두 적은 뒤 판정 화면과 결과표를 확인한다. Codex CLI의 /goal을 사용할 수 있으면 한 줄 전체를 입력한다. 일반 대화에서는 /goal 뒤의 본문을 입력한다.
 
 ```text
 /goal HANDOFF.md, AGENTS.md, .agents/skills/analyze-oscillation/SKILL.md와 wiki/protocol.md를 읽어. python tools/session.py next로 03~07을 추가하고 이 다섯 파일을 분석해줘. 기존 scripts/analyze.py 함수를 재사용해 scripts/batch.py를 작성하고 실행해. 파일별로 예외를 격리하고 단위 미상은 추정값을 비운 채 보류해. 보류 입력은 추정표와 적합 그림을 만들지 마. 보류 외 각 파일은 1부처럼 outputs/번호/에 parameters.csv, figure.png, figure.pdf, report.md를 저장하고 이상치 민감도와 잔차 패턴을 비교해. outputs/summary.csv에 file,status,gamma_s_inv,f_hz,reason 열을 두고 03.csv 같은 파일명과 OK, REVIEW, HOLD 중 하나를 기록해. 보류 외 두 추정값은 개별 표와 동일하게 기록해. reason에는 보류 시 A1, 나머지는 A2~A4 중 해당 지침 번호와 관측 근거를 명시해. REVIEW의 reason에는 A2 최대 절대 잔차 또는 A4 RMS 값도 mm 단위로 소수 셋째 자리까지 적어. runs/part2/progress.md에 확장자 포함 다섯 파일명과 진행 및 근거를 남겨. python tools/session.py audit를 실행하고 문제를 수정해 다시 검사해. 같은 원인으로 두 번 실패하면 남은 문제를 보고해. 검증한 재사용 지식만 근거와 함께 wiki에 기록해. 판정표는 저장하되 대화에는 검사 통과 여부와 04·07 그림 경로만 보고해. 판정과 사유는 내가 비교를 마친 뒤 요청할 때 공개해.
 ```
 
-실행 중에는 자신의 연구 업무, 허용 자료, 검증 근거와 중단 조건을 적는다. 13시 34분까지 지연되면 강사가 제공하는 잔차 화면을 본다. 53쪽 이후 [2부 결과 패키지](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/results.zip)를 열어 대조한다.
+실행 중에는 자신의 연구 업무, 허용 자료, 검증 근거와 중단 조건을 적는다. 13시 34분까지 지연되면 강사가 제공하는 잔차 화면을 본다. 판정 공개 이후 [2부 결과 패키지](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/results.zip)를 열어 대조한다.
 
 선택 활동으로 materials/atlas.html에서 예시 연구 프로젝트의 물리 실험과 감쇠진동을 더블클릭한다. 지도는 강사가 준비한 예시다. 열려면 인터넷에 연결해야 한다. 본인 코드와 파일 구성을 비교한다. CLI에서는 /goal로 목표 확인, /goal pause와 /goal resume으로 일시 정지와 재개를 시연한다.
 
