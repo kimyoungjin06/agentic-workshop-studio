@@ -41,3 +41,7 @@ Canva 저장 후 표지·목차를 기존 이미지와 대조하고 63개 노트
 [쪽별 발표 멘트](workshops/hanyang-erica-ai/speaker.md)와 [화면 원고](workshops/hanyang-erica-ai/slides64.md)를 사용한다. 이전 63장 원고는 보관한다. 63쪽에서 질의응답과 과제 안내를 마치고 마지막 30초에 64쪽을 읽는다. 공통 문장 검토 기준은 [제작 프롬프트](.agents/skills/lecture-emphasis/prompt.md)에 있다.
 
 강의 제작 프롬프트와 강조 스킬의 줄 간격 기본값은 1.1이다. 새 발표본에서는 글상자 설정과 별도 상자로 나뉜 문단의 실제 줄 사이 거리를 함께 확인한다.
+
+## Agenda 시안 검토 이후
+
+[5종 개선 계획](workshops/hanyang-erica-ai/template-plan.md)에 기존 평가와 완료 기준을 기록했다. 다음 작업은 시안 4의 성공 출력, 3의 잔차 확대, 2의 응답 비교 순이다. 52장 압축안은 미확정이며 기존 64장과 실습 배포본은 유지한다.

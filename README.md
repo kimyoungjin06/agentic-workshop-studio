@@ -4,7 +4,7 @@
 
 ## 다음 강의 준비
 
-[발표 멘트](workshops/hanyang-erica-ai/speaker.md) · [64장 발표 원고](workshops/hanyang-erica-ai/slides64.md) · [이전 47장 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
+[발표 멘트](workshops/hanyang-erica-ai/speaker.md) · [64장 발표 원고](workshops/hanyang-erica-ai/slides64.md) · [이전 47장 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 개선 계획](workshops/hanyang-erica-ai/template-plan.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
 
 현재 진행표는 64장, 120분 기준입니다. [디자인 7단계](.agents/skills/lecture-emphasis/SKILL.md) · [복사용 프롬프트](.agents/skills/lecture-emphasis/prompt.md) · [현장 운영과 검토](workshops/hanyang-erica-ai/field.md) [이전 26장](workshops/hanyang-erica-ai/slides.md)은 보관용입니다.
 

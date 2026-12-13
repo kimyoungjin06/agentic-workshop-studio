@@ -48,3 +48,7 @@
 ## 제작 단계별 검토
 
 [강의 디자인 제작 순서](.agents/skills/lecture-emphasis/SKILL.md)와 [검토 기록](.agents/skills/lecture-emphasis/review.md)을 사용한다. 전체 제작 전 대표 시안을 먼저 검토한다.
+
+## 실습 템플릿 개선
+
+[ERICA 대표 5장 개선 계획](workshops/hanyang-erica-ai/template-plan.md)에서 검토 근거와 수정 순서를 확인한다. 비교 화면에는 실제 결과를 같은 높이에, 실습 화면에는 명령 바로 아래에 성공 출력과 중단 조건을 배치한다. 그래프는 청중이 판독할 부분을 가장 크게 보여 준다.
