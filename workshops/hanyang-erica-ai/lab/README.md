@@ -2,6 +2,7 @@
 
 Codex에서 이 폴더를 열고 상위 폴더의 실습서에서 요청문을 하나씩 복사한다. 참가자는 Python 3.11~3.12와 requirements.txt의 라이브러리를 사용한다. 명령은 모두 여기서 실행한다.
 
+- 코드를 작성할 때 scripts, outputs, runs/live 폴더가 없으면 먼저 만든다.
 - 1부에서 data/01.csv로 시작한다. second 명령으로 두 번째 파일을 추가한다.
 - save가 성공하면 HANDOFF.md와 runs/part1/manifest.json이 생긴다.
 - 2부에서는 이 폴더를 그대로 열어 새 대화를 시작한다. check로 파일을 대조한 뒤 next로 새 입력을 불러온다.

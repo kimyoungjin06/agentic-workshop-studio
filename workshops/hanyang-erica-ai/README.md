@@ -4,6 +4,8 @@
 
 **Codex에서 lab 폴더만 열고 이 안내서를 옆에 띄운다.** 두 시간 동안 같은 폴더를 쓴다. 시연 화면은 materials 폴더에서 연다. 코드 블록은 하나씩 에이전트에게 보내거나 터미널에서 명령을 직접 실행한다.
 
+[참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
+
 ## 수업 전
 
 Python 3.11 또는 3.12, 프로젝트 파일과 터미널을 쓸 수 있는 Codex 환경을 준비한다. 압축을 전부 풀고 lab에서 다음 작업을 요청한다.
