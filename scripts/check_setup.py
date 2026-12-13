@@ -20,6 +20,15 @@ base = root / "workshops/hanyang-erica-ai"
 for entry in ("slides.md", "instructor.md", "lab/tools/session.py", "materials/map.html", "materials/rag.html"):
     if not (base / entry).is_file():
         errors.append(entry)
+for item in ("HARNESS.md", "templates/profile.example.md", "templates/brief.md",
+             "templates/seed.yaml", "templates/handoff.md", "templates/wiki-page.md",
+             "scripts/harness.py", "tests/test_harness.py"):
+    if not (root / item).is_file():
+        errors.append(item)
+for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-management', 'lecture-planning', 'workshop-release', 'lecture-review', 'erica-slides'):
+    path = root / ".agents/skills" / skill / "SKILL.md"
+    if not path.is_file() or f"name: {skill}\n" not in path.read_text(encoding="utf-8"):
+        errors.append(skill)
 if errors:
     raise SystemExit("확인 필요 — " + ", ".join(errors))
 print("지침 연결 및 필수 파일 확인 완료")

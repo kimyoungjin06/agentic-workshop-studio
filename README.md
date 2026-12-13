@@ -1,12 +1,16 @@
 # agentic-workshop-studio
 
-**한양대 ERICA AI 이니셔티브 세미나 자료 보관** · 교수 대상 2시간 강의에서 사용한 원고, 실습 파일과 결과물을 강의 시점의 버전으로 보관합니다.
+**강의 기획·제작·보관** · [강의 모듈](lecture-modules/README.md)을 재사용하고, 행사별 원고와 실습 파일을 보존합니다. ERICA 세미나는 첫 적용 사례입니다.
 
 ## 다음 강의 준비
 
 [47장 강의 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
 
 개정안은 기존 Canva 저장본과 구분한다. 현재 배포 자료는 아래에서 찾는다.
+
+## 공개 기본값과 개인 설정
+
+[기본 사용법과 스킬](HARNESS.md) · 설정 없이 바로 시작할 수 있습니다. 선택적으로 `python3 scripts/harness.py init`을 실행하면 Git에서 제외되는 개인 설정 파일이 생깁니다.
 
 ## 시작하기
 
