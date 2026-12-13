@@ -1,10 +1,10 @@
 # ERICA 강의 인계
 
-- [본문 26장](workshops/hanyang-erica-ai/slides.md)과 [실습서](workshops/hanyang-erica-ai/README.md)의 시간표를 통일했다. 세션별 인계는 실습 폴더 lab 안에서 수행한다.
-- [강사 코드](workshops/hanyang-erica-ai/instructor.md)로 01·02 재실행, save, check, next, audit와 06 예측 오차를 검증했다. 실험 웹페이지의 로컬 사본에서도 401행 CSV를 내보내 분석했다.
-- 기존 Canva 11장과 추가 본문 26장, 총 37장의 저장을 확인했다. 추가 하단의 글꼴과 자간은 원본과 다르다.
-- [다음 판의 47장 진행표](workshops/hanyang-erica-ai/guide.md), [벤치마크](workshops/hanyang-erica-ai/benchmark.md)와 제작 스킬을 추가했다. 시안 6장의 키보드 전환과 화면 넘침, 파일 연결과 시간 합계를 검사했다. Canva 원본은 이번 개정 대상에서 제외했다.
-- 다음 리허설에서는 실제 디자인 비교 실험과 모의 행정 입력 시연을 준비한다. 현행 실습서의 A/B 비교는 새 진행표에서 12:30에 진행한다.
+[발표 47장](workshops/hanyang-erica-ai/slides47.md)과 [실습서](workshops/hanyang-erica-ai/README.md)는 12:00~14:00 기준이다. 첫 20분은 이론, 12:30에 두 요청을 비교한다. 같은 lab에서 save와 새 대화 check로 1부와 2부를 잇는다. 원본 37쪽과 이전 26장 원고는 보관한다.
+
+- [강사 리허설](workshops/hanyang-erica-ai/instructor.md)의 second, save, check, next, audit, 06 예측 오차 검사를 다시 통과했다.
+- 모의 정산과 반감기 비교 파일은 materials에 있다. 세 화면은 한 세션에서 조건을 나눠 만든 예시다. 모델의 독립 반복 비교는 별도 실험으로 남겼다.
+- 발표 전 실험 웹페이지와 현장 권한, 글꼴을 확인한다.
 
 ## 공개 기본값과 개인화
 
