@@ -13,9 +13,9 @@
 Python 3.11 또는 3.12, 프로젝트 파일과 터미널을 쓸 수 있는 Codex 환경을 준비한다. 압축을 전부 풀고 lab에서 다음 작업을 요청한다.
 
 ```text
-현재 위치에 AGENTS.md, tools/session.py, data/01.csv가 있는지 확인해줘.
+현재 위치에 AGENTS.md, tools/session.py, data/01.csv가 있는지 확인해줘. CSV 저장 전에 python tools/session.py prepare를 실행해 runs/live를 만들어 줘.
 이 프로젝트에서 사용할 Python 환경에 python -m pip install -r requirements.txt를 실행하고 numpy, scipy, matplotlib을 불러올 수 있는지 확인해줘.
-이후 명령에서도 같은 환경을 사용해줘.
+이후 명령에서도 같은 환경을 사용해줘. 준비가 늦어지면 웹 실험부터 참여하고 2부에서 별도 폴더에 푼 복구본으로 합류한다.
 ```
 
 ## 1부 · 첫 번째 대화
@@ -54,13 +54,17 @@ Python 3.11 또는 3.12, 프로젝트 파일과 터미널을 쓸 수 있는 Code
 
 [용수철 실험](https://kimyoungjin06.github.io/agentic-visualization-lab/)에서 자유 진동, 질량 1 kg, 강성 64 N/m, 감쇠 0.6 N·s/m로 설정한다. 공기저항과 측정 잡음을 끄고 추를 당겨 놓는다. 8초 뒤 CSV를 받아 lab/runs/live/spring.csv로 복사한다. 다시 같은 조건에서 공기저항만 켜 보고, 다음에는 저항을 끄고 잡음만 바꾼다. 저항은 운동에, 측정 잡음은 관측에 작용한다.
 
+> 개인 CSV가 없으면 data/01.csv만 사용해 열 이름, 단위, 시간 간격과 행 수를 검산해 줘. 원본을 유지하고 측정 시작과 끝을 모두 포함해 줘.
+
+개인 CSV도 저장한 경우
+
 > runs/live/spring.csv와 data/01.csv의 열, 행 수, 시간 간격, 단위를 먼저 검사해 줘. 원본을 유지하고 모르는 단위는 묻고 기다려 줘. 측정 시작과 끝을 포함하면 50 Hz에서 8초 동안 몇 점인지 검산해 줘.
 
 직접 받은 파일은 독립 실험이다. 공통 파일을 덮어쓰지 않는다. 실험이 막히면 01만 사용한다.
 
 ### 12:30–12:39 요청 비교와 모델 적용
 
-새 대화를 두 개 열고 각각 같은 01.csv를 첨부한다. 두 대화 모두 파일을 쓰지 않도록 하고 답변만 비교한다.
+같은 모델과 도구 권한으로 새 대화를 두 개 열고 각각 같은 01.csv를 첨부한다. 두 대화 모두 파일을 쓰지 않도록 하고 답변만 비교한다.
 
 > A. 이 데이터를 분석해 줘.
 
@@ -68,7 +72,7 @@ Python 3.11 또는 3.12, 프로젝트 파일과 터미널을 쓸 수 있는 Code
 
 단위, 잔차, 재실행 코드, 중단 기준이 실제로 있는지 각각 표시한다. 차이가 없을 수도 있다. 같은 모델과 B를 유지한 채 연구실 지침을 추가했을 때 어떤 검사와 기록이 더 생기는지 확인한다.
 
-시간이 부족하면 미리 받아 둔 A의 답변을 쓴다. 이어서 lab에서 B에 다음 조건을 더한다.
+시간이 부족하면 미리 받아 둔 A의 답변을 쓴다. 비교용 두 대화는 닫고 lab에서 새 작업 대화를 연다. B 요청과 다음 조건을 함께 전달해 분석 파일을 만든다.
 
 ```text
 runs/live/spring.csv가 있으면 01과 같은 코드로 분석해 outputs/spring/에 별도로 저장해 줘. 01과 주파수가 같은지 가정하지 마.
@@ -112,10 +116,10 @@ HANDOFF.md와 runs/part1/manifest.json을 확인한다. 이어서 **같은 lab �
 
 ### 13:00–13:05 인계 확인
 ```text
-HANDOFF.md와 AGENTS.md를 읽고 python tools/session.py check를 실행해줘. 1부의 분석 코드, 원자료, 추정값과 검증 결과를 실제 파일에서 확인해줘. 각 근거 파일의 경로와 아직 판단해야 할 사항을 설명해줘. 추가 분석은 잠시 기다려줘.
+python tools/session.py check를 실행하고 실패하면 변경 사항만 보고하고 중단해줘. 성공하면 HANDOFF.md와 AGENTS.md에서 마지막 검증 결과와 다음 작업을 한 줄씩 복원해줘. 1부의 분석 코드, 원자료, 추정값과 검증 결과를 실제 파일에서 확인해줘. 각 근거 파일의 경로와 아직 판단해야 할 사항을 설명해줘. 추가 분석은 잠시 기다려줘.
 ```
 
-문제가 있으면 이전 대화의 작업 폴더를 다시 연다. 파일 변경이 감지되면 원래 인계본과 대조한다. 해시 비교는 저장 이후의 변경을 검사하며, 물리적 타당성은 별도로 검토한다.
+저장을 마치지 못하면 실습실의 1부 복구본을 별도 위치에 풀고 lab에서 시작한다. Python이 없으면 강사 검사 화면과 인계서를 대조한다. 파일 변경이 감지되면 원래 인계본과 대조한다. 해시 비교는 저장 이후의 변경을 검사하며, 물리적 타당성은 별도로 검토한다.
 
 ### 13:05–13:15 규칙과 Skill
 
@@ -132,13 +136,15 @@ Ouroboros의 목표 구체화, Hermes Agent의 절차 재사용, OpenClaw의 접
 materials/rag.html을 열어 검색 수를 1개와 2개로 바꾼다. 두 번째 질문에 어떤 문서가 근거로 나오는지 비교한다. 복사한 요청문은 별도 대화에 붙여 넣는다. 장비 제조사를 묻고 인용문이 답변을 뒷받침하는지 확인한다. 작업 중인 2부 대화로 돌아온다.
 
 ### 13:25–13:40 목표 실행
-Codex CLI의 /goal을 사용할 수 있으면 한 줄 전체를 입력한다. 일반 대화에서는 /goal 뒤의 본문을 입력한다.
+먼저 wiki/protocol.md를 읽는다. 단위 미상은 보류한다. 최대 절대 잔차 1 mm, 결측률 1%, 잔차 RMS 0.15 mm 중 하나라도 초과하면 검토한다. 52쪽 공개 전 04와 07의 검토 이유를 기록한다. Codex CLI의 /goal을 사용할 수 있으면 한 줄 전체를 입력한다. 일반 대화에서는 /goal 뒤의 본문을 입력한다.
 
 ```text
-/goal HANDOFF.md, AGENTS.md, .agents/skills/analyze-oscillation/SKILL.md와 wiki/protocol.md를 읽어. python tools/session.py next로 03~07을 추가하고 이 다섯 파일을 분석해줘. 기존 scripts/analyze.py 함수를 재사용해 scripts/batch.py를 작성하고 실행해. 파일별로 예외를 격리하고 단위 미상은 추정값을 비운 채 보류해. 유효한 파일의 적합과 잔차를 outputs/번호/에 저장하고 이상치 민감도와 잔차 패턴을 비교해. outputs/summary.csv에 file,status,gamma_s_inv,f_hz,reason 열을 두고 03.csv 같은 파일명과 OK, REVIEW, HOLD 중 하나를 기록해. runs/part2/progress.md에 진행과 근거를 남겨. python tools/session.py audit를 실행하고 문제를 수정해 다시 검사해. 같은 원인으로 두 번 실패하면 남은 문제를 보고해. 검증한 재사용 지식만 근거와 함께 wiki에 기록해. 5개 상태와 판정 근거, 연구자에게 물어볼 질문을 보고하고 종료해.
+/goal HANDOFF.md, AGENTS.md, .agents/skills/analyze-oscillation/SKILL.md와 wiki/protocol.md를 읽어. python tools/session.py next로 03~07을 추가하고 이 다섯 파일을 분석해줘. 기존 scripts/analyze.py 함수를 재사용해 scripts/batch.py를 작성하고 실행해. 파일별로 예외를 격리하고 단위 미상은 추정값을 비운 채 보류해. 보류 입력은 추정표와 적합 그림을 만들지 마. 보류 외 각 파일은 1부처럼 outputs/번호/에 parameters.csv, figure.png, figure.pdf, report.md를 저장하고 이상치 민감도와 잔차 패턴을 비교해. outputs/summary.csv에 file,status,gamma_s_inv,f_hz,reason 열을 두고 03.csv 같은 파일명과 OK, REVIEW, HOLD 중 하나를 기록해. 보류 외 두 추정값은 개별 표와 동일하게 기록해. reason에는 보류 시 A1, 나머지는 A2~A4 중 해당 지침 번호와 관측 근거를 명시해. REVIEW의 reason에는 A2 최대 절대 잔차 또는 A4 RMS 값도 mm 단위로 소수 셋째 자리까지 적어. runs/part2/progress.md에 확장자 포함 다섯 파일명과 진행 및 근거를 남겨. python tools/session.py audit를 실행하고 문제를 수정해 다시 검사해. 같은 원인으로 두 번 실패하면 남은 문제를 보고해. 검증한 재사용 지식만 근거와 함께 wiki에 기록해. 5개 상태와 판정 근거, 연구자에게 물어볼 질문을 보고하고 종료해.
 ```
 
 실행 중에는 materials/atlas.html에서 예시 연구 프로젝트의 물리 실험과 감쇠진동을 더블클릭한다. 지도는 강사가 준비한 예시다. 열려면 인터넷에 연결해야 한다. 본인 코드와 파일 구성을 비교한다. CLI에서는 /goal로 목표 확인, /goal pause와 /goal resume으로 일시 정지와 재개를 시연한다.
+
+선택 검증. 직접 검토한 신뢰 가능한 코드에 한해 python tools/replay.py --trusted로 빈 출력 폴더에서 재현한다. 임시 폴더는 보안 격리 환경이 아니다.
 
 ### 13:40–13:45 모델 선택
 

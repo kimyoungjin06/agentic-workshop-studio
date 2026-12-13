@@ -14,3 +14,7 @@
 [비판 검토](.agents/skills/lecture-review/SKILL.md)를 구성·시안·전체 검토에 연결했다. 52쪽에서 잘못된 판정 사유가 자동 검사를 통과하는 반례를 다룬다. [검토 기록](workshops/hanyang-erica-ai/review61.md)과 강사 안내를 함께 확인한다.
 
 [독립 검토 1차](workshops/hanyang-erica-ai/review61.md)를 마쳤다. 이후에는 단계별 새 검토자를 사용한다. 인계문 및 산출물 검증 누락은 강사 안내로 보완했으며 코드 수정과 재검증은 남았다.
+
+## 독립 재검토 후 수정본
+
+앞선 미해결 목록 중 인계 검증과 산출물 검사는 수정했다. [검토 결과](workshops/hanyang-erica-ai/review61.md)와 [강사 준비](workshops/hanyang-erica-ai/instructor.md)를 따른다. 강사 코드에는 스킬 복사와 재실행 검증을 포함한다. 두 패키지는 python3 scripts/check_participant_packages.py 경로 명령으로 함께 확인한다. 원고 번호는 표지와 목차 포함 기준이다.

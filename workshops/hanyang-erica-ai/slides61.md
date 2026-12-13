@@ -1,8 +1,8 @@
 # 에이전틱 AI 활용 연구 업무 효율화 사례
 
-한양대학교 ERICA AI 이니셔티브 세미나 · 120분 · [실습서](README.md) · [강사 진행과 복구](instructor.md) · [검토 기록](review61.md)
+한양대학교 ERICA AI 이니셔티브 세미나 · 120분 · [실습서](README.md) · [강사 진행과 복구](https://github.com/kimyoungjin06/agentic-workshop-studio/blob/main/workshops/hanyang-erica-ai/instructor.md) · [검토 기록](https://github.com/kimyoungjin06/agentic-workshop-studio/blob/main/workshops/hanyang-erica-ai/review61.md)
 
-발표본의 텍스트와 강조를 보관한다. 사진과 그래프는 발표 화면에서 보고, 실습은 실습서의 전체 요청문으로 진행한다. 47장 구성은 [이전 판](slides47.md)에서 확인한다.
+발표본의 텍스트와 강조를 보관한다. 사진과 그래프는 발표 화면에서 보고, 실습은 실습서의 전체 요청문으로 진행한다. 47장 구성은 [이전 판](https://github.com/kimyoungjin06/agentic-workshop-studio/blob/main/workshops/hanyang-erica-ai/slides47.md)에서 확인한다.
 
 | 시간 | 쪽 | 진행 |
 |---|---|---|
@@ -180,17 +180,17 @@
 - **검토용 금액까지만** 입력
 - Manus 등 범용 에이전트에 위임할 때도 최종 제출은 담당자가 승인한다.
 
-참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/receipts.html>
+참고 자료　<https://manus.im/> · <https://kimyoungjin06.github.io/agentic-visualization-lab/erica/receipts.html>
 
-## 16 · 에이전트가 성공률 50%로 수행하는 과제의 길이
+## 16 · AI가 50% 확률로 완수하는 과제
 
-- 과제 수행 시간의 추세
-- **약 7개월마다 두 배**
-- 같은 과제를 전문가가 수행할 때
-- 걸리는 시간을 기준으로 삼았다.
-- Kwa et al. (2025)　METR, Fig. 1　·　2019–2025년 모델, 169개 과제
+- 전문가의 작업 시간으로 본
+- 과제의 길이가
+- 약 7개월마다 두 배
+- 개발·추론·ML 등 169개 과제
+- Kwa et al. (2025)　METR, Fig. 1　·　2019–2025년　·　세로축은 전문가 소요 시간(로그 눈금)
 
-참고 자료　<https://manus.im/> · <https://arxiv.org/abs/2503.14499>
+참고 자료　<https://arxiv.org/abs/2503.14499>
 
 ## 17 · OpenMAIC　/　연구 자료에서 수업으로
 
@@ -249,38 +249,41 @@
 
 참고 자료　<https://arxiv.org/abs/2405.15793>
 
-## 22 · 동일한 요청으로 제작한 세 가지 교보재
+## 22 · 같은 과제, 세 가지 제작 조건
 
-- 공통 과제　/　**감쇠율을 조절해** 진폭 반감기를 확인하는 실험 화면 제작
 - 화면 1
 - 화면 2
 - 화면 3
-- 비교 기준　/　단위 표시, 첫 조작, 글자 크기, 모바일 화면, 초기화
+- 공통 과제　/　감쇠율을 바꾸며 진폭 반감기를 확인하는 화면 제작
+- 각 화면에서 감쇠율을 두 배로 바꾸고 초기화와 CSV 저장 기능의 위치를 확인한다.
 
 참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/design.html>
 
-## 23 · 디자인 스킬　/　검토 기준을 바꾼 결과
+## 23 · 조건별 1회 시연　/　조작 방식의 차이
 
-- C　검토 스킬 추가
-- 조건 **초기화와 CSV 저장**
+- 화면 1
+- C　지침·스킬·예시
+- 초기화와 CSV 저장
+- 화면 2
 - A　기본 요청
-- 감쇠율 슬라이더
+- 슬라이더 직접 조절
+- 화면 3
 - B　설계 지침 추가
-- **두 배로 바꾸는 버튼**
-- 확인할 동작　/　감쇠율을 두 배로 바꾸고, 결과를 저장한 뒤 처음 상태로 복귀
+- 두 배 버튼
+- 조건별 1회 시연　/　C에는 예시 화면도 포함되어 스킬만의 효과를 분리할 수 없다.
 
 참고 자료　<https://github.com/nexu-io/open-design>
 
-## 24 · 실습 준비　/　감쇠진동 연구실
+## 24 · 실습 준비　/　작업 폴더 확인
 
-- 실습실
-- 시작 파일 다운로드와 압축 해제
-- Codex
-- **lab 폴더만** 프로젝트로 열기
-- 환경 확인
-- python -m pip install -r requirements.txt
-- 웹 참여
-- 용수철 실험과 관측값 비교
+- 시작 파일
+- 압축을 풀고 lab 폴더만 열기
+- 준비 확인
+- python tools/session.py prepare
+- 성공 기준
+- runs/live 폴더와 data/01.csv 확인
+- 설치 지연 시
+- 웹 실험 참여 후 39쪽에서 복구본 사용
 - https://kimyoungjin06.github.io/agentic-visualization-lab/erica/
 
 참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/>
@@ -316,18 +319,23 @@
 
 ## 28 · 50 Hz로 8초간 기록한 401개 관측값
 
-- 개인 실험
-- **runs/live/spring.csv**
-- 400개 구간에 시작점 한 개 추가
-- 공통 실험
-- **data/01.csv**
-- 동일한 코드로 별도 분석
-- 두 실험의 조건에 따라 진동수는 달라질 수 있다.
+- 공통 분석
+- data/01.csv의 열 이름과 단위 확인
+- 직접 측정한 경우
+- runs/live/spring.csv에 따로 저장해 비교
+- 저장이 어려운 경우
+- 개인 파일 없이 01.csv만 사용
+- 개인 실험의 진동수와 공통 데이터의 진동수는 다를 수 있다.
 
-## 29 · 분석 요청만 바꿔 본다.
+## 29 · 분석 요청 비교　/　같은 조건에서 시작
 
-- 같은 모델과 같은 실험 데이터
-- **분석 요청만** 바꿔 본다.
+- 입력
+- 두 대화에 같은 01.csv 첨부
+- 실행 조건
+- 같은 모델과 도구 권한으로 새 대화를 각각 열기
+- 비교 대상
+- 단위 확인, 잔차 검토, 재실행 코드의 유무
+- 각 1회 시연　/　비교용 대화 두 개를 닫고 33쪽부터 lab의 새 작업 대화에서 실행한다.
 
 ## 30 · 요청 A　/　분석 대상만 지정
 
@@ -353,13 +361,13 @@
 
 $$x(t)=C+A e^{-\gamma t}\cos(2\pi ft+\phi)$$
 
-## 33 · 실행 요청　/　다음 파일에도 쓸 수 있는 코드
+## 33 · lab의 새 대화　/　다음 파일에도 쓸 수 있는 코드
 
 - 분석 조건을 runs/part1/spec.md에 기록하세요.
 - scripts/analyze.py에서 **시간 단위를 초로 통일**한 뒤 적합하세요.
 - outputs/01/에 추정값 **표, 그림, 보고서**를 저장하세요.
 - 원본은 보존하고 재실행 명령을 제시하세요.
-- 실습실의 전체 요청문 복사　/　python scripts/analyze.py data/01.csv
+- 분석 파일은 이 대화에서만 생성　/　python scripts/analyze.py data/01.csv
 
 참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/#s1230>
 
@@ -399,22 +407,29 @@ $$\gamma=\frac{\ln(h_1/h_2)}{t_2-t_1}$$
 - 1.250035 Hz
 - 동일한 관측 자료의 허용 오차　/　감쇠율 차이 10⁻⁶ s⁻¹ 미만, 진동수 차이 10⁻⁶ Hz 미만
 
-## 38 · 첫 대화를 마치기 전　/　분석 기록 저장
+## 38 · 첫 대화를 마치기 전　/　인계 기록 저장
 
-- 실행
-- python tools/session.py **save**
-- 인계서
-- **HANDOFF.md**에서 분석 조건과 재실행 명령 확인
-- 검증 기록
-- runs/part1/manifest.json에서 파일 목록 확인
-- 검사를 통과한 뒤 대화를 닫는다. 같은 lab 폴더는 그대로 둔다.
+- 저장
+- python tools/session.py save
+- 확인할 파일
+- HANDOFF.md와 두 실험의 그림·PDF·추정값·보고서
+- 해시 목록
+- runs/part1/manifest.json
+- 저장에 성공하면 현재 대화를 닫고 같은 lab 폴더에서 새 대화를 연다.
 
 참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/#s1255>
 
-## 39 · 분석을 이어갈 수 있어야 한다.
+## 39 · 2부　/　새 대화에서 분석 이어가기
 
-- 대화를 닫은 뒤에도
-- **분석을 이어갈 수** 있어야 한다.
+- 저장 완료
+- 기존 lab에서 새 대화 시작
+- 저장 실패
+- 별도 위치에 1부 복구본을 풀고 lab 열기
+- 모든 실행자
+- python tools/session.py check
+- Python 미설치
+- 강사 검사 화면과 복구본의 인계서 대조
+- 검사 후 인계서만 보고 마지막 검증 결과와 다음 작업을 한 줄씩 기록한다.
 
 참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/#help>
 
@@ -535,24 +550,32 @@ $$\gamma=\frac{\ln(h_1/h_2)}{t_2-t_1}$$
 - 새 실험 파일 다섯 개
 - 판단을 **보류할 때도 기준**이 필요하다.
 
-## 50 · /goal의 완료 조건과 중단 기준
+## 50 · 결과를 보기 전　/　파일별 판정 기준
 
-- 목표　/　03~07의 처리 상태와 판단 근거를 다섯 행으로 기록
-- 목표 설정
-- 분석 실행
-- audit 검사
-- 실패 원인을 고친 뒤 재검사
-- 중단 기준　/　**같은 원인으로 두 번 실패**하면 실행을 멈추고 남은 문제를 보고한다.
+- ① 보류　HOLD
+- 시간 단위 미상인 파일만 보류하고 추정값은 빈칸
+- ② 검토　REVIEW
+- 최대 절대 잔차 > 1 mm, 잔차 RMS > 0.15 mm,
+- 결측률 > 1% 중 하나라도 충족
+- ③ 통과　OK
+- 위 조건에 해당하지 않는 유효한 파일
+- 이 합성 실습에만 적용하는 기준　/　wiki/protocol.md　A1–A4
 
 참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/#s1325>
 
-## 51 · /goal　/　파일별로 처리하고 검증하기
+## 51 · /goal　/　다섯 파일의 판정과 검증
 
-- python tools/session.py next로 03~07을 추가하세요.
-- 기존 함수를 재사용해 scripts/batch.py를 작성하고 실행하세요.
-- outputs/summary.csv에 **파일별 판정과 근거**를 남기세요.
-- python tools/session.py **audit**로 결과를 검증하세요.
-- 실습실의 전체 요청문 사용　·　같은 원인으로 두 번 실패하면 중단하고 보고
+- 입력 준비
+- python tools/session.py next
+- 분석과 기록
+- 파일별 산출물, summary.csv와 progress.md 저장
+- 직접 판단
+- 04·07의 잔차를 보고 검토 근거를 각각 기록
+- 실행 후 검사
+- python tools/session.py audit
+- 실습실의 전체 요청문을 사용한다. 같은 원인으로 두 번 실패하면 실행을 멈추고 보고한다.
+
+참고 자료　<https://kimyoungjin06.github.io/agentic-visualization-lab/erica/#s1325>
 
 ## 52 · 분석 결과　/　통과 2건, 검토 2건, 보류 1건
 
@@ -564,11 +587,12 @@ $$\gamma=\frac{\ln(h_1/h_2)}{t_2-t_1}$$
 - **시간 단위 확인 전까지** 감쇠율과 진동수는 빈칸
 - outputs/summary.csv　·　다섯 행의 파일명, 상태, 추정값과 근거 대조
 
-## 53 · 같은 검토 판정, 서로 다른 잔차
+## 53 · 잔차로 구분하는 한 점의 이탈과 반복 패턴
 
-- 04　**한 점**에서 5.913 mm
-- 07　**반복되는 잔차**, RMS 1.034 mm
-- 04는 한 관측값의 영향을, 07은 단일 모형으로 설명되지 않는 주기성을 조사한다.
+- 세로축 범위 다름
+- 04　최대 절댓값 5.913　/　RMS 0.302 mm
+- 07　최대 절댓값 2.292　/　RMS 1.034 mm
+- 04　한 점 제외 시 감쇠율 변화 −0.00149 s⁻¹　　　　07　음영 구간(1.5–3.5초)에서 반복 패턴 확인
 
 ## 54 · 새 데이터로 확인하는 모형의 예측력
 

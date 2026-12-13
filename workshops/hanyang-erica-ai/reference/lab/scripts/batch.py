@@ -27,3 +27,10 @@ with open('outputs/summary.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
     w.writerow(['file','status','gamma_s_inv','f_hz','reason'])
     w.writerows(rows)
+
+log = Path("runs/part2/progress.md")
+log.parent.mkdir(parents=True, exist_ok=True)
+with log.open("a", encoding="utf-8") as stream:
+    stream.write("## 일괄 분석 결과\n\n")
+    for name, status, _, _, reason in rows:
+        stream.write(f"- {name} · {status} · {reason}\n")
