@@ -17,7 +17,7 @@ for name in ("AGENTS.md", "README.md"):
     if not path.is_file() or "](DESIGN.md)" not in path.read_text(encoding="utf-8"):
         errors.append(name + " → DESIGN.md")
 base = root / "workshops/hanyang-erica-ai"
-for entry in ("slides.md", "instructor.md", "lab/tools/session.py", "materials/map.html", "materials/rag.html"):
+for entry in ("slides54.md", "speaker.md", "instructor.md", "lab/tools/session.py", "materials/map.html", "materials/rag.html"):
     if not (base / entry).is_file():
         errors.append(entry)
 for item in ("HARNESS.md", "templates/profile.example.md", "templates/brief.md",
@@ -32,6 +32,11 @@ for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-
 for name in ('prompt.md', 'review.md'):
     if not (root / '.agents/skills/lecture-emphasis' / name).is_file():
         errors.append(name)
+for skill, role in (("interview", "socratic-interviewer"), ("seed", "seed-architect")):
+    folder = root / ".agents/skills" / ("ouroboros-" + skill)
+    for item in ("SKILL.md", "SOURCE.md", "LICENSE", f"references/agents/{role}.md"):
+        if not (folder / item).is_file():
+            errors.append(f"{skill}/{item}")
 if errors:
     raise SystemExit("확인 필요 — " + ", ".join(errors))
 print("지침 연결 및 필수 파일 확인 완료")

@@ -1,6 +1,7 @@
 """Check both published participant archives against local lecture sources."""
 from pathlib import Path
 from zipfile import ZipFile
+import hashlib
 import re
 import sys
 import tempfile
@@ -10,7 +11,17 @@ BASE = Path(__file__).resolve().parents[1] / "workshops/hanyang-erica-ai"
 
 
 def check(folder):
+    index = folder / "index.html"
+    if index.exists():
+        page = index.read_text(encoding="utf-8")
+        times = re.findall(r"^### (\d\d):(\d\d)–", (BASE / "README.md").read_text(encoding="utf-8"), re.M)
+        if re.findall(r'<details id="s(\d{4})"', page) != [h + m for h, m in times]:
+            raise SystemExit("Participant schedule and website differ")
     for package in ("start", "resume"):
+        if index.exists():
+            version = hashlib.sha256((folder / (package + ".zip")).read_bytes()).hexdigest()[:9]
+            if f'{package}.zip?v={version}' not in page:
+                raise SystemExit(f"{package}: outdated website link")
         with ZipFile(folder / (package + ".zip")) as z:
             names = set(z.namelist())
             for path in ("README.md", "slides54.md", "slides64.md", "teams.md", "materials/ab.md", "lab/tools/session.py", "lab/tools/replay.py",

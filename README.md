@@ -4,9 +4,11 @@
 
 ## 다음 강의 준비
 
-[발표 멘트](workshops/hanyang-erica-ai/speaker.md) · [64장 발표 원고](workshops/hanyang-erica-ai/slides64.md) · [이전 47장 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 개선 계획](workshops/hanyang-erica-ai/template-plan.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
+[54장 발표 멘트](workshops/hanyang-erica-ai/speaker.md) · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 개선 계획](workshops/hanyang-erica-ai/template-plan.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
 
-[새 54장 진행표와 발표 메모](workshops/hanyang-erica-ai/slides54.md) · 120분. 위 64장 원고와 멘트는 이전 판입니다. [디자인 7단계](.agents/skills/lecture-emphasis/SKILL.md) · [복사용 프롬프트](.agents/skills/lecture-emphasis/prompt.md) · [현장 운영과 검토](workshops/hanyang-erica-ai/field.md) [이전 26장](workshops/hanyang-erica-ai/slides.md)은 보관용입니다.
+[새 54장 진행표와 발표 메모](workshops/hanyang-erica-ai/slides54.md) · 120분. [디자인 7단계](.agents/skills/lecture-emphasis/SKILL.md) · [복사용 프롬프트](.agents/skills/lecture-emphasis/prompt.md) · [현장 운영과 검토](workshops/hanyang-erica-ai/field.md)
+
+[이전 64장](workshops/hanyang-erica-ai/slides64.md)과 [이전 26장](workshops/hanyang-erica-ai/slides.md)은 보관용입니다.
 
 ## 공개 기본값과 개인 설정
 
@@ -17,7 +19,7 @@
 [참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
 
 1. [공통 지침](AGENTS.md), [설계 기준](DESIGN.md)과 [현재 상태](HANDOFF.md)를 읽습니다.
-2. [참가자 실습서](workshops/hanyang-erica-ai/README.md), [발표 64장](workshops/hanyang-erica-ai/slides64.md), [강사 리허설과 복구](workshops/hanyang-erica-ai/instructor.md)를 확인합니다. 참가자는 [실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/)에서 시작 ZIP을 풀고 lab만 엽니다.
+2. [참가자 실습서](workshops/hanyang-erica-ai/README.md), [발표 54장](workshops/hanyang-erica-ai/slides54.md), [강사 리허설과 복구](workshops/hanyang-erica-ai/instructor.md)를 확인합니다. 참가자는 [실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/)에서 시작 ZIP을 풀고 lab만 엽니다.
 3. 저장소 루트에서 `python3 scripts/check_setup.py`로 지침 연결과 필수 파일을 검사합니다. Python 3 표준 라이브러리만 사용합니다.
 
 Codex는 AGENTS.md를 읽습니다. Claude Code와 Gemini CLI는 각각 CLAUDE.md와 GEMINI.md에서 같은 파일을 가져옵니다. 규칙 변경은 AGENTS.md에서만 합니다.
