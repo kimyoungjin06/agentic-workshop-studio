@@ -63,3 +63,7 @@ Canva 저장 후 표지·목차를 기존 이미지와 대조하고 63개 노트
 ## 발표자료 제작과 리허설
 
 [faculty-slides](.agents/skills/faculty-slides/SKILL.md)는 다른 주제에도 복사할 수 있는 단일 파일이다. [54장 운영 검토](workshops/hanyang-erica-ai/rehearsal54.md)는 실측과 수업 시간 추정을 구분한다. 원본 Canva와 참가자 배포 파일은 이 검토에서 변경하지 않았다.
+
+## 참고작 없는 새 발표
+
+[faculty-slides](.agents/skills/faculty-slides/SKILL.md)의 학술 미니멀 스타일을 기본값으로 쓴다. 새 발표는 과거 디자인을 찾지 않고 이번 목차를 기준 화면으로 쓴다. 사용자가 지정한 기존 자료를 개정할 때만 그 원본을 대조한다.
