@@ -25,7 +25,7 @@ for item in ("HARNESS.md", "templates/profile.example.md", "templates/brief.md",
              "scripts/harness.py", "tests/test_harness.py"):
     if not (root / item).is_file():
         errors.append(item)
-for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-management', 'lecture-planning', 'workshop-release', 'lecture-review', 'erica-slides', 'lecture-emphasis'):
+for skill in ('research-brief', 'quality-review', 'session-handoff', 'knowledge-management', 'lecture-planning', 'faculty-slides', 'workshop-release', 'lecture-review', 'erica-slides', 'lecture-emphasis'):
     path = root / ".agents/skills" / skill / "SKILL.md"
     if not path.is_file() or f"name: {skill}\n" not in path.read_text(encoding="utf-8"):
         errors.append(skill)

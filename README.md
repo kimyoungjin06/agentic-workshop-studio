@@ -2,9 +2,23 @@
 
 **강의 기획·제작·보관** · [강의 모듈](lecture-modules/README.md)을 재사용하고, 행사별 원고와 실습 파일을 보존합니다. ERICA 세미나는 첫 적용 사례입니다.
 
+## 발표자료 제작 스킬
+
+Codex에서 이 저장소를 프로젝트로 열고 새 대화에 아래처럼 입력합니다. [faculty-slides](.agents/skills/faculty-slides/SKILL.md)는 한 파일로도 사용할 수 있습니다. 다른 프로젝트에서는 해당 파일을 `.agents/skills/faculty-slides/SKILL.md`에 복사한 뒤 새 대화를 시작합니다. 자동 검색이 안 되면 파일 경로를 직접 지정합니다. Canva 편집에는 별도 연결과 대상 디자인 권한이 필요합니다.
+
+```text
+$faculty-slides 첨부한 연구 자료로 대학원생 대상 50분 세미나를 구성해 줘.
+청중이 그래프에서 이상점을 구별하는 게 목표야. 목차와 대표 시안부터 보여 줘.
+```
+
+```text
+$faculty-slides 이 Canva 링크의 발표자료를 2시간 강의 기준으로 독립 검토해 줘.
+발표자, 처음 온 교수, 설치가 늦어진 참가자로 리허설하고 원본은 유지해 줘.
+```
+
 ## 다음 강의 준비
 
-[54장 발표 멘트](workshops/hanyang-erica-ai/speaker.md) · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 개선 계획](workshops/hanyang-erica-ai/template-plan.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
+[54장 리허설과 시간표](workshops/hanyang-erica-ai/rehearsal54.md) · [54장 발표 멘트](workshops/hanyang-erica-ai/speaker.md) · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [템플릿 개선 계획](workshops/hanyang-erica-ai/template-plan.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md) · [슬라이드 스킬](.agents/skills/erica-slides/SKILL.md)
 
 [새 54장 진행표와 발표 메모](workshops/hanyang-erica-ai/slides54.md) · 120분. [디자인 7단계](.agents/skills/lecture-emphasis/SKILL.md) · [복사용 프롬프트](.agents/skills/lecture-emphasis/prompt.md) · [현장 운영과 검토](workshops/hanyang-erica-ai/field.md)
 

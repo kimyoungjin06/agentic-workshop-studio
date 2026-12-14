@@ -59,3 +59,7 @@ Canva 저장 후 표지·목차를 기존 이미지와 대조하고 63개 노트
 [냉각 예제](lecture-modules/cooling/README.md)로 주제가 바뀌어도 단위와 검산값을 인계하는지 확인한다. [독립 검토](HARNESS.md#독립-검토)는 스테이지에 올린 파일을 기준으로 한다. 로컬 검토 기록은 커밋하지 않는다.
 
 현행 54장 원고와 speaker.md의 순서를 일치시켰다. 강사와 참가자는 guide.md부터 읽는다. 실제 Canva 병합 여부와 현장 소요 시간은 별도로 확인한다.
+
+## 발표자료 제작과 리허설
+
+[faculty-slides](.agents/skills/faculty-slides/SKILL.md)는 다른 주제에도 복사할 수 있는 단일 파일이다. [54장 운영 검토](workshops/hanyang-erica-ai/rehearsal54.md)는 실측과 수업 시간 추정을 구분한다. 원본 Canva와 참가자 배포 파일은 이 검토에서 변경하지 않았다.
