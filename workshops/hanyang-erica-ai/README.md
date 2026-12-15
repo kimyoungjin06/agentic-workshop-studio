@@ -8,9 +8,9 @@
 
 [참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
 
-실습은 아래 시간표를 따라간다. [54장 발표 흐름](slides54.md)에는 정답이 있으므로 잔차 판정을 마친 뒤 복습할 때 연다. 1부는 24쪽부터 실습하고 2부는 34쪽에서 새 대화를 연다. 도입부의 요청문은 강사 시연용 예시다.
+실습은 아래 시간표를 따라간다. 1부는 용수철 실험부터 진행하고 2부는 새 대화에서 인계 확인으로 시작한다. 도입부의 요청문은 강사 시연용 예시다.
 
-**최종 목표**는 같은 분석을 새 파일에 적용하고, 자동화해도 되는 단계와 연구자가 판단할 근거를 정하는 것이다. 원고와 결과표는 판단을 기록한 뒤 열고 에이전트에는 lab만 제공한다.
+**최종 목표**는 같은 분석을 새 파일에 적용하고, 자동화해도 되는 단계와 연구자가 판단할 근거를 정하는 것이다. 결과표는 판단을 기록한 뒤 열고 에이전트에는 lab만 제공한다.
 
 ## 수업 전
 

@@ -38,8 +38,7 @@ $faculty-slides [Canva 링크]의 발표자료를 2시간 강의 기준으로 �
 
 - **참가자** · [실습서](workshops/hanyang-erica-ai/README.md)
 - **강사** · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [54장 발표 원고](workshops/hanyang-erica-ai/slides54.md) · [발표 대본](workshops/hanyang-erica-ai/speaker.md) · [리허설 시간표](workshops/hanyang-erica-ai/rehearsal54.md) · [현장 운영](workshops/hanyang-erica-ai/field.md) · [복구 절차](workshops/hanyang-erica-ai/instructor.md)
-- **제작 기록** · [ERICA 슬라이드 스킬](.agents/skills/erica-slides/SKILL.md) · [템플릿 개선 계획](workshops/hanyang-erica-ai/template-plan.md) · [템플릿 비교](workshops/hanyang-erica-ai/benchmark.md)
-- **이전 판** · [64장](workshops/hanyang-erica-ai/slides64.md) · [26장](workshops/hanyang-erica-ai/slides.md)
+- **제작** · [ERICA 슬라이드 스킬](.agents/skills/erica-slides/SKILL.md) · [이전 제작 기록](archive/README.md)
 
 ## 함께 쓰는 저장소
 
@@ -53,6 +52,6 @@ Codex는 [AGENTS.md](AGENTS.md)를 읽습니다. Claude Code와 Gemini CLI도 �
 
 - **시작 전 확인** — 저장소 루트에서 `python3 scripts/check_setup.py`로 지침 연결과 필수 파일을 검사합니다. 이 검사는 Python 3.9 이상 표준 라이브러리만 사용합니다. 개별 예제의 실행 환경은 해당 안내서를 따릅니다.
 - **개인 설정** — 선택 사항입니다. `python3 scripts/harness.py init`으로 Git에서 제외되는 로컬 설정을 만듭니다.
-- **기록** — 초안과 로그는 로컬 `runs/`에, 검증된 지식은 [Wiki](wiki/index.md)에 남깁니다. 공개 가능한 이전 자료는 `archive/`에 선별해 보관합니다.
+- **기록** — 초안과 로그는 로컬 `runs/`에, 검증된 지식은 [Wiki](wiki/index.md)에 남깁니다. 이전 공개 판은 Git 이력에서 확인합니다.
 
 [MIT 라이선스](LICENSE) · 외부 자료는 각 출처의 이용 조건을 확인하세요.

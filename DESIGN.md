@@ -43,7 +43,7 @@
 
 ## 다음 판의 기준
 
-[강의안](workshops/hanyang-erica-ai/slides54.md)에 따라 개인의 일상과 교수의 하루에서 시작해 시각·검색·도구·접근 권한, 데이터와 스킬로 이어 간다. 연구자가 검증할 부분과 자동 처리 범위를 구분한다. [벤치마크](workshops/hanyang-erica-ai/benchmark.md)와 [제작 스킬](.agents/skills/erica-slides/SKILL.md)을 함께 참고한다. 기존 Canva 37장은 보존한다.
+[강의안](workshops/hanyang-erica-ai/slides54.md)에 따라 개인의 일상과 교수의 하루에서 시작해 시각·검색·도구·접근 권한, 데이터와 스킬로 이어 간다. 연구자가 검증할 부분과 자동 처리 범위를 구분한다. [제작 스킬](.agents/skills/erica-slides/SKILL.md)을 참고한다. 기존 Canva 37장은 보존한다.
 
 ## 제작 단계별 검토
 
@@ -51,4 +51,4 @@
 
 ## 실습 템플릿 개선
 
-[ERICA 대표 5장 개선 계획](workshops/hanyang-erica-ai/template-plan.md)에서 검토 근거와 수정 순서를 확인한다. 비교 화면에는 실제 결과를 같은 높이에, 실습 화면에는 명령 바로 아래에 성공 출력과 중단 조건을 배치한다. 그래프는 청중이 판독할 부분을 가장 크게 보여 준다.
+비교 화면에는 실제 결과를 같은 높이에, 실습 화면에는 명령 바로 아래에 성공 출력과 중단 조건을 배치한다. 그래프는 청중이 판독할 부분을 가장 크게 보여 준다.
