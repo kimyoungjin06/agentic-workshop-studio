@@ -1,50 +1,26 @@
 # agentic-workshop-studio
 
-**강의 주제와 학습 목표를 발표자료, 실습, 강사 대본으로 발전시키는 작업 공간입니다.** 새 강의를 기획하거나 기존 자료를 검토하고, 다음 강의에서 다시 쓸 활동과 행사별 기록을 나누어 보관합니다.
+**스킬로 연구 결과와 실습 예제를 강의로 구성합니다.** 청중, 발표 시간, 학습자가 할 일을 정한 뒤 목차와 대표 시안을 만들고 검토합니다.
+
+## 제작 사례 · ERICA AI 연구 실습
+
+[공개 Canva 발표자료](https://kimyoungjin06.my.canva.site/erica-ai)는 연구 업무를 고르고, 분석을 재실행하고, 결과를 검증하는 과정을 다룹니다. [참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/)에서 사용한 실습 자료를 볼 수 있습니다.
+
+[강의 진행 기준](workshops/hanyang-erica-ai/guide.md) · [강사 복구 절차](workshops/hanyang-erica-ai/instructor.md) · [이전 제작 기록](archive/README.md)
 
 ## 내 강의로 시작하기
 
-Codex에서 이 저장소를 열고 새 대화에 `$faculty-slides`와 주제를 입력하세요. 기존 발표자료 없이도 시작할 수 있습니다. 청중, 시간, 수강생이 직접 할 일을 덧붙이면 실습 범위를 조정하기 쉽습니다.
+Codex에서 저장소를 열고 `$faculty-slides`와 주제, 청중, 시간을 입력합니다.
 
 ```text
-$faculty-slides 대학원생 대상 30분 강의를 만들어 줘. 주제는 설문 응답률이야.
-A는 100명 중 80명, B는 300명 중 60명이 응답한 가상 사례를 써 줘.
-학생이 전체 응답률을 먼저 예측하고, 단순 평균과 다른 이유를 설명하게 해 줘.
-목차와 대표 시안부터 보여 줘. 정답은 예측을 받은 뒤 공개해 줘.
+$faculty-slides 대학원생 대상 30분 강의를 설계해 줘.
+CSV로 새 데이터를 예측한 사례를 사용하고, 학생이 예측 오차를 직접 비교하게 해 줘.
+목차와 대표 시안을 먼저 보여 주고, 실습 시간과 복구 방법을 점검해 줘.
 ```
 
-기본 스타일은 **학술 미니멀**입니다. 흰 바탕에 왼쪽 정렬, Pretendard 굵기와 파란 강조색을 사용합니다. 기존 디자인은 직접 지정한 경우에만 참고합니다.
+[발표 제작 스킬](.agents/skills/faculty-slides/SKILL.md) · [디자인 7단계](.agents/skills/lecture-emphasis/SKILL.md) · [강의 검토](.agents/skills/lecture-review/SKILL.md) · [재사용 강의 모듈](lecture-modules/README.md)
 
-### 기존 강의 검토하기
-
-```text
-$faculty-slides [Canva 링크]의 발표자료를 2시간 강의 기준으로 독립 검토해 줘.
-발표자, 처음 온 교수, 설치가 늦어진 참가자로 리허설하고 원본은 유지해 줘.
-```
-
-[제작 스킬](.agents/skills/faculty-slides/SKILL.md)을 다른 프로젝트의 `.agents/skills/faculty-slides/SKILL.md`로 복사해도 됩니다. 새 대화에서 스킬이 보이지 않으면 파일 경로를 직접 지정하세요. Canva 편집에는 별도 연결과 디자인 권한이 필요합니다.
-
-| 목적 | 시작할 곳 |
-|---|---|
-| 강의 구성과 대표 시안 만들기 | [디자인 7단계](.agents/skills/lecture-emphasis/SKILL.md) · [복사용 프롬프트](.agents/skills/lecture-emphasis/prompt.md) |
-| 발표 시간과 실습 가능성 점검하기 | [독립 검토](.agents/skills/lecture-review/SKILL.md) |
-| 활동을 다른 수업에서 재사용하기 | [강의 모듈](lecture-modules/README.md) · [뉴턴의 냉각 법칙 예제](lecture-modules/cooling/README.md) |
-
-## 적용 사례 · 한양대학교 ERICA AI 이니셔티브 세미나
-
-감쇠진동 분석을 새 세션에서 이어가는 120분 실습 강의입니다. 참가자는 시작 파일의 압축을 풀고 `lab` 폴더만 Codex에서 엽니다.
-
-[참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
-
-- **참가자** · [실습서](workshops/hanyang-erica-ai/README.md)
-- **강사** · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [공개 Canva 발표자료](https://kimyoungjin06.my.canva.site/erica-ai) · [발표 대본](workshops/hanyang-erica-ai/speaker.md) · [리허설 시간표](workshops/hanyang-erica-ai/rehearsal54.md) · [현장 운영](workshops/hanyang-erica-ai/field.md) · [복구 절차](workshops/hanyang-erica-ai/instructor.md)
-- **제작** · [ERICA 슬라이드 스킬](.agents/skills/erica-slides/SKILL.md) · [이전 제작 기록](archive/README.md)
-
-## 함께 쓰는 저장소
-
-[연구 분석](https://github.com/kimyoungjin06/agentic-research-lab) · [시각화·교보재](https://github.com/kimyoungjin06/agentic-visualization-lab) · [강의 제작](https://github.com/kimyoungjin06/agentic-workshop-studio)
-
-각 저장소는 따로 사용할 수 있습니다. 위의 설문 예시는 한 주제를 연구 분석, 교보재 제작, 강의 설계로 이어 가는 방법을 보여 줍니다.
+[CSV 연구 예제](https://github.com/kimyoungjin06/agentic-research-lab)와 [시각화·웹 보고서](https://github.com/kimyoungjin06/agentic-visualization-lab)를 입력으로 사용할 수 있습니다.
 
 ## 작업 환경
 

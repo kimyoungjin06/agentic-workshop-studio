@@ -17,7 +17,7 @@ for name in ("AGENTS.md", "README.md"):
     if not path.is_file() or "](DESIGN.md)" not in path.read_text(encoding="utf-8"):
         errors.append(name + " → DESIGN.md")
 base = root / "workshops/hanyang-erica-ai"
-for entry in ("slides54.md", "speaker.md", "instructor.md", "lab/tools/session.py", "materials/map.html", "materials/rag.html"):
+for entry in ("guide.md", "field.md", "instructor.md", "lab/tools/session.py", "materials/map.html", "materials/rag.html"):
     if not (base / entry).is_file():
         errors.append(entry)
 for item in ("HARNESS.md", "templates/profile.example.md", "templates/brief.md",
