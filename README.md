@@ -37,7 +37,7 @@ $faculty-slides [Canva 링크]의 발표자료를 2시간 강의 기준으로 �
 [참가자 실습실](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/) · [시작 파일](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/start.zip) · [1부 복구본](https://kimyoungjin06.github.io/agentic-visualization-lab/erica/resume.zip)
 
 - **참가자** · [실습서](workshops/hanyang-erica-ai/README.md)
-- **강사** · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [54장 발표 원고](workshops/hanyang-erica-ai/slides54.md) · [발표 대본](workshops/hanyang-erica-ai/speaker.md) · [리허설 시간표](workshops/hanyang-erica-ai/rehearsal54.md) · [현장 운영](workshops/hanyang-erica-ai/field.md) · [복구 절차](workshops/hanyang-erica-ai/instructor.md)
+- **강사** · [강의 가이드](workshops/hanyang-erica-ai/guide.md) · [공개 Canva 발표자료](https://kimyoungjin06.my.canva.site/erica-ai) · [발표 대본](workshops/hanyang-erica-ai/speaker.md) · [리허설 시간표](workshops/hanyang-erica-ai/rehearsal54.md) · [현장 운영](workshops/hanyang-erica-ai/field.md) · [복구 절차](workshops/hanyang-erica-ai/instructor.md)
 - **제작** · [ERICA 슬라이드 스킬](.agents/skills/erica-slides/SKILL.md) · [이전 제작 기록](archive/README.md)
 
 ## 함께 쓰는 저장소
